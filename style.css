@@ -1,0 +1,36 @@
+h1{
+  text-align: center;
+  text-decoration: underline;
+  
+  color:rgb(29, 29, 28) ;
+}
+body{
+    background-image: url(../../../Downloads/riho-kroll-m4sGYaHYN5o-unsplash.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+button{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background-color: black;
+  color: aliceblue;
+  height: 30px;
+  width: 50px;
+   
+}
+div{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+   height: 100vh;
+
+   width: 80px;
+   
+  font-size: 40px;   
+  }
